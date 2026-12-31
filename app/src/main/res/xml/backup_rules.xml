@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Strictly prevent user examination papers, staged local models, and SQLite DB from leaving the device -->
+    <exclude domain="file" path="paper_library" />
+    <exclude domain="file" path="local_models" />
+    <exclude domain="database" path="." />
+</full-backup-content>

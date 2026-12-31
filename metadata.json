@@ -1,0 +1,6 @@
+{
+  "name": "JEE Predictor AI",
+  "description": "Local, evidence-based JEE Main and JEE Advanced pattern prediction, chronological backtesting, paper extraction, expected paper generation, and study analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
